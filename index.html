@@ -9,193 +9,212 @@
   <meta property="og:description" content="Programmer from Ljubljana, Slovenia. Machine learning, reinforcement learning, RAG and cryptography." />
   <meta property="og:url" content="https://jskeob.github.io/" />
   <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#000000" />
   <link rel="icon" href="images/avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <header class="topbar">
-    <div class="wrap topbar__inner">
-      <a class="logo" href="#">Jakob Omahen</a>
-      <nav class="menu" aria-label="Main">
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="mark" href="#top" aria-label="Jakob Omahen, home"><span class="mark__box">J</span>OMAHEN</a>
+      <nav class="nav" aria-label="Main">
         <a href="#about">About</a>
-        <a href="#projects">Projects</a>
+        <a href="#work">Work</a>
         <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#interests">Interests</a>
-        <a href="#contact">Contact</a>
+        <a href="#background">Background</a>
+        <a href="#contact" class="nav__cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <div class="wrap layout">
+  <main id="top">
 
-    <!-- Sidebar -->
-    <aside class="sidebar">
-      <div class="box">
-        <div class="box__title">Profile</div>
-        <div class="box__body profile">
-          <img src="images/avatar.png" alt="Bitmoji of Jakob" width="120" height="115" />
-          <div class="profile__name">Jakob Omahen</div>
-          <div class="profile__role">programmer · student · runner</div>
-          <table class="kv">
-            <tr><th>Location</th><td>Ljubljana, Slovenia</td></tr>
-            <tr><th>Focus</th><td>ML, RL, RAG, crypto</td></tr>
-            <tr><th>Language</th><td>Python</td></tr>
-            <tr><th>Studying</th><td class="todo-inline">to fill in</td></tr>
-          </table>
+    <!-- Hero -->
+    <section class="hero">
+      <svg class="hero__art" viewBox="0 0 600 600" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M600 0 L180 420 L600 600" />
+          <path d="M600 120 L300 420" />
+          <path d="M600 240 L420 420 L600 600" />
+          <path d="M180 420 H600" />
+          <path d="M300 420 V600" />
+          <path d="M420 420 V600" />
+          <circle cx="450" cy="300" r="120" />
+        </g>
+        <g fill="currentColor">
+          <rect x="174" y="414" width="12" height="12" />
+          <rect x="294" y="414" width="12" height="12" />
+          <rect x="414" y="414" width="12" height="12" />
+          <rect x="444" y="174" width="12" height="12" />
+        </g>
+        <rect class="hero__accent" x="566" y="234" width="12" height="12" />
+      </svg>
+      <div class="wrap hero__inner">
+        <p class="kicker">Ljubljana, Slovenia</p>
+        <h1>Learning systems.<br />Careful code.<br />Long distances.</h1>
+        <p class="hero__lead">
+          I'm Jakob Omahen, a programmer and student working on reinforcement learning,
+          retrieval-augmented generation and applied cryptography, mostly in Python.
+        </p>
+        <div class="actions">
+          <a class="btn btn--accent" href="#work">See my work <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
+    </section>
 
-      <div class="box" id="contact">
-        <div class="box__title">Contact</div>
-        <div class="box__body">
-          <table class="kv">
-            <tr><th>Email</th><td><a href="mailto:jakobnogomet@gmail.com">jakobnogomet@gmail.com</a></td></tr>
-            <tr><th>GitHub</th><td><a href="https://github.com/jskeob">jskeob</a></td></tr>
-            <tr><th>Old GitHub</th><td><a href="https://github.com/jakeob77">jakeob77</a></td></tr>
-            <tr><th>Instagram</th><td><a href="https://www.instagram.com/jakob_omahen/">jakob_omahen</a></td></tr>
-          </table>
-          <p class="note">I try to reply to every email within three days.</p>
+    <!-- Focus strip -->
+    <section class="focus" aria-label="Focus areas">
+      <div class="wrap grid4">
+        <div class="cell"><span class="num">01</span><h3>Reinforcement learning</h3><p>From first principles to AlphaZero-style self-play.</p></div>
+        <div class="cell"><span class="num">02</span><h3>Retrieval-augmented generation</h3><p>Document pipelines, vector search and open LLMs.</p></div>
+        <div class="cell"><span class="num">03</span><h3>Cryptography</h3><p>RSA, elliptic curves, certificates and transparency logs.</p></div>
+        <div class="cell"><span class="num">04</span><h3>High-performance computing</h3><p>Training and inference jobs on national HPC infrastructure.</p></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section--light" id="about">
+      <div class="wrap split">
+        <h2>About</h2>
+        <div class="prose">
+          <p class="lead">
+            I'm a student from Ljubljana with programming at the centre of what I do. I started out writing
+            small Python games and moved on to machine learning, reinforcement learning, RAG and cryptography.
+          </p>
+          <p>
+            I went to <a href="https://www.gimb.org/">Gimnazija Bežigrad</a> high school in Ljubljana. Before that I
+            spent seven years at <a href="https://www.gs-domzale.si/">Music School Domžale</a>, playing the trumpet,
+            five of them in the school orchestra.
+          </p>
+          <p>
+            Away from the keyboard I run and swim, have played football and basketball, and enjoy reading,
+            music and cooking.
+          </p>
+          <p class="todo">[To fill in] What you're studying now and what you want to do next.</p>
         </div>
       </div>
-    </aside>
+    </section>
 
-    <!-- Main -->
-    <main class="content">
-
-      <section class="box" id="about">
-        <div class="box__title">About</div>
-        <div class="box__body">
-          <p>
-            Hi, I'm Jakob, a student from Ljubljana, Slovenia. Programming is at the centre of what I do.
-            I started out writing small Python games and have since moved on to machine learning,
-            reinforcement learning, retrieval-augmented generation (RAG) and cryptography.
-          </p>
-          <p>
-            I went to <a href="https://www.gimb.org/">Gimnazija Bežigrad</a> high school in Ljubljana. Before that I spent
-            seven years at <a href="https://www.gs-domzale.si/">Music School Domžale</a>, where I played the trumpet and
-            was a member of the orchestra for five years.
-          </p>
-          <p class="todo">[to fill in] What you're studying now and what you'd like to do next.</p>
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Selected work</h2>
+          <a class="link" href="https://github.com/jskeob?tab=repositories">All repositories →</a>
         </div>
-      </section>
-
-      <section class="box" id="projects">
-        <div class="box__title">Projects</div>
-        <div class="box__body box__body--flush">
-          <table class="list">
-            <thead>
-              <tr><th class="c-year">Year</th><th>Project</th><th class="c-tags">Tags</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="c-year">2026</td>
-                <td>
-                  <a class="title" href="https://github.com/jskeob/rl-to-alphazero">From RL to AlphaZero</a>
-                  <div class="desc">A staged path through reinforcement learning, from the basics to an AlphaZero-style agent, with tests and job scripts for training on the Slovenian national HPC cluster (Arnes).</div>
-                </td>
-                <td class="c-tags"><span class="tag">python</span> <span class="tag">rl</span> <span class="tag">hpc</span></td>
-              </tr>
-              <tr>
-                <td class="c-year">2025–26</td>
-                <td>
-                  <a class="title" href="https://github.com/jskeob/rag-backend">RAG back-end for AKOS</a>
-                  <div class="desc">Ingestion pipeline that turns PDFs and other documents into a Qdrant vector database, plus a chat interface that answers questions with open LLMs (Qwen), run on HPC.</div>
-                </td>
-                <td class="c-tags"><span class="tag">python</span> <span class="tag">rag</span> <span class="tag">llm</span> <span class="tag">qdrant</span></td>
-              </tr>
-              <tr>
-                <td class="c-year">2026</td>
-                <td>
-                  <a class="title" href="https://github.com/jskeob/crypto">Crypto toolkit</a>
-                  <div class="desc">RSA key handling, NIST P-256 elliptic-curve parameters, DER certificate parsing, socket connections and Certificate Transparency log lookups by SPKI SHA-256 digest.</div>
-                </td>
-                <td class="c-tags"><span class="tag">python</span> <span class="tag">rsa</span> <span class="tag">ecc</span> <span class="tag">x509</span></td>
-              </tr>
-              <tr>
-                <td class="c-year">2022</td>
-                <td>
-                  <a class="title" href="https://github.com/jskeob/Chess-in-terminal">Chess in the terminal</a>
-                  <div class="desc">Full game of chess played in the terminal against a computer that picks moves greedily.</div>
-                </td>
-                <td class="c-tags"><span class="tag">python</span> <span class="tag">game ai</span></td>
-              </tr>
-              <tr>
-                <td class="c-year">2022</td>
-                <td>
-                  <a class="title" href="https://github.com/jskeob/Rock-paper-scissors-with-Tkinter">Rock, paper, scissors with Tkinter</a>
-                  <div class="desc">Desktop version with a Tkinter GUI and a computer opponent, made for a school project.</div>
-                </td>
-                <td class="c-tags"><span class="tag">python</span> <span class="tag">tkinter</span></td>
-              </tr>
-              <tr>
-                <td class="c-year">2022</td>
-                <td>
-                  <a class="title" href="https://github.com/jskeob/Rock-paper-scissors-in-the-terminal">Rock, paper, scissors in the terminal</a>
-                  <div class="desc">Rock, paper, scissors against the computer, played in the terminal.</div>
-                </td>
-                <td class="c-tags"><span class="tag">python</span></td>
-              </tr>
-            </tbody>
-          </table>
-          <div class="more"><a href="https://github.com/jskeob?tab=repositories">All repositories →</a></div>
+        <div class="grid3">
+          <article class="card">
+            <div class="card__meta"><span>2026</span><span class="status">Active</span></div>
+            <h3>From RL to AlphaZero</h3>
+            <p>A staged path through reinforcement learning, from the basics to an AlphaZero-style agent, with tests and job scripts for training on the Slovenian national HPC cluster (Arnes).</p>
+            <ul class="tags"><li>Python</li><li>RL</li><li>MCTS</li><li>HPC</li></ul>
+            <a class="link" href="https://github.com/jskeob/rl-to-alphazero">View project →</a>
+          </article>
+          <article class="card">
+            <div class="card__meta"><span>2025–26</span></div>
+            <h3>RAG back-end for AKOS</h3>
+            <p>An ingestion pipeline that turns PDFs and other documents into a Qdrant vector database, plus a chat interface that answers questions with open LLMs (Qwen), run on HPC.</p>
+            <ul class="tags"><li>Python</li><li>RAG</li><li>LLMs</li><li>Qdrant</li></ul>
+            <a class="link" href="https://github.com/jskeob/rag-backend">View project →</a>
+          </article>
+          <article class="card">
+            <div class="card__meta"><span>2026</span></div>
+            <h3>Crypto toolkit</h3>
+            <p>RSA key handling, NIST P-256 elliptic-curve parameters, DER certificate parsing, socket connections and Certificate Transparency log lookups by SPKI SHA-256 digest.</p>
+            <ul class="tags"><li>Python</li><li>RSA</li><li>ECC</li><li>X.509</li></ul>
+            <a class="link" href="https://github.com/jskeob/crypto">View project →</a>
+          </article>
+          <article class="card">
+            <div class="card__meta"><span>2022</span></div>
+            <h3>Chess in the terminal</h3>
+            <p>A full game of chess played in the terminal against a computer opponent that chooses moves greedily.</p>
+            <ul class="tags"><li>Python</li><li>Game AI</li></ul>
+            <a class="link" href="https://github.com/jskeob/Chess-in-terminal">View project →</a>
+          </article>
+          <article class="card">
+            <div class="card__meta"><span>2022</span></div>
+            <h3>Rock, paper, scissors with Tkinter</h3>
+            <p>A desktop version with a Tkinter GUI and a computer opponent, built for a school project.</p>
+            <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+            <a class="link" href="https://github.com/jskeob/Rock-paper-scissors-with-Tkinter">View project →</a>
+          </article>
+          <article class="card">
+            <div class="card__meta"><span>2022</span></div>
+            <h3>Rock, paper, scissors in the terminal</h3>
+            <p>The first one: rock, paper, scissors against the computer, played in the terminal.</p>
+            <ul class="tags"><li>Python</li></ul>
+            <a class="link" href="https://github.com/jskeob/Rock-paper-scissors-in-the-terminal">View project →</a>
+          </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="box" id="skills">
-        <div class="box__title">Skills</div>
-        <div class="box__body box__body--flush">
-          <table class="kv kv--wide">
-            <tr><th>Languages</th><td>Python, HTML, CSS, Bash</td></tr>
-            <tr><th>Machine learning</th><td>Reinforcement learning, AlphaZero / MCTS, RAG, LLMs (Qwen), vector search</td></tr>
-            <tr><th>Infrastructure</th><td>Qdrant, HPC job scripts, Linux, Git &amp; GitHub</td></tr>
-            <tr><th>Security</th><td>RSA, elliptic curves (P-256), X.509 / DER, Certificate Transparency</td></tr>
-            <tr><th>Spoken</th><td>Slovenian, English <span class="todo-inline">(others? to fill in)</span></td></tr>
-          </table>
+    <!-- Skills -->
+    <section class="section section--light" id="skills">
+      <div class="wrap split">
+        <h2>Skills</h2>
+        <dl class="rows">
+          <div><dt>Programming</dt><dd>Python, Bash, HTML, CSS</dd></div>
+          <div><dt>Machine learning</dt><dd>Reinforcement learning, AlphaZero / MCTS, RAG, LLMs (Qwen), vector search</dd></div>
+          <div><dt>Infrastructure</dt><dd>Qdrant, HPC job scripts, Linux, Git and GitHub</dd></div>
+          <div><dt>Security</dt><dd>RSA, elliptic curves (P-256), X.509 / DER, Certificate Transparency</dd></div>
+          <div><dt>Languages</dt><dd>Slovenian, English <span class="todo-inline">[others? to fill in]</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Background -->
+    <section class="section" id="background">
+      <div class="wrap split">
+        <h2>Background</h2>
+        <dl class="rows rows--time">
+          <div class="todo-row"><dt>[Years]</dt><dd><strong>[To fill in] University and programme</strong></dd></div>
+          <div><dt>From 2021</dt><dd><strong><a href="https://www.gimb.org/">Gimnazija Bežigrad</a></strong>, Ljubljana<span class="sub">High school. First Python projects: rock, paper, scissors games and a terminal chess engine.</span></dd></div>
+          <div><dt>7 years</dt><dd><strong><a href="https://www.gs-domzale.si/">Music School Domžale</a></strong><span class="sub">Trumpet, with five years in the school orchestra.</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Interests -->
+    <section class="section section--light" id="interests">
+      <div class="wrap">
+        <div class="section__head"><h2>Outside of code</h2></div>
+        <div class="grid4 grid4--boxed">
+          <div class="cell"><span class="num">Run</span><h3>Running</h3><p>Free-time runner. <span class="todo-inline">[Distances, PBs or races to fill in]</span></p></div>
+          <div class="cell"><span class="num">Swim</span><h3>Sport</h3><p>Swimming, and years of football and basketball.</p></div>
+          <div class="cell"><span class="num">Play</span><h3>Music</h3><p>Seven years on the trumpet, five in an orchestra.</p></div>
+          <div class="cell"><span class="num">Read</span><h3>Reading &amp; cooking</h3><p>What fills the rest of the week.</p></div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="box" id="education">
-        <div class="box__title">Education</div>
-        <div class="box__body box__body--flush">
-          <table class="list">
-            <thead><tr><th class="c-year">Years</th><th>Institution</th></tr></thead>
-            <tbody>
-              <tr class="todo-row">
-                <td class="c-year">?</td>
-                <td><span class="title">[to fill in] University and programme</span></td>
-              </tr>
-              <tr>
-                <td class="c-year">from 2021</td>
-                <td><a class="title" href="https://www.gimb.org/">Gimnazija Bežigrad</a>, Ljubljana<div class="desc">High school.</div></td>
-              </tr>
-              <tr>
-                <td class="c-year">7 years</td>
-                <td><a class="title" href="https://www.gs-domzale.si/">Music School Domžale</a><div class="desc">Trumpet; five years in the school orchestra.</div></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="kicker">Contact</p>
+        <h2>Let's talk.</h2>
+        <a class="contact__email" href="mailto:jakobnogomet@gmail.com">jakobnogomet@gmail.com <span aria-hidden="true">→</span></a>
+        <p class="contact__note">I try to reply to every email within three days.</p>
+        <ul class="contact__links">
+          <li><a href="https://github.com/jskeob">GitHub</a></li>
+          <li><a href="https://www.instagram.com/jakob_omahen/">Instagram</a></li>
+          <li><a href="https://github.com/jakeob77">Older projects (jakeob77)</a></li>
+        </ul>
+      </div>
+    </section>
 
-      <section class="box" id="interests">
-        <div class="box__title">Interests</div>
-        <div class="box__body box__body--flush">
-          <table class="kv kv--wide">
-            <tr><th>Running</th><td>Free-time runner. <span class="todo-inline">(distances / PBs / races to fill in)</span></td></tr>
-            <tr><th>Sport</th><td>Played football and basketball; swimming.</td></tr>
-            <tr><th>Music</th><td>Trumpet for seven years, orchestra for five.</td></tr>
-            <tr><th>Other</th><td>Reading, cooking.</td></tr>
-          </table>
-        </div>
-      </section>
-
-    </main>
-  </div>
+  </main>
 
   <footer class="footer">
-    <div class="wrap">&copy; 2026 Jakob Omahen · hosted on GitHub Pages</div>
+    <div class="wrap footer__inner">
+      <span>&copy; 2026 Jakob Omahen</span>
+      <span>Hosted on GitHub Pages</span>
+    </div>
   </footer>
 
 </body>
